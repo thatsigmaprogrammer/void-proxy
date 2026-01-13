@@ -5,3 +5,4 @@ edition = "2024"
 
 [dependencies]
 eframe = { version = "0.33.3", default-features = false, features = ["default_fonts", "glow", "persistence"] }
+iptables = "0.6.0"

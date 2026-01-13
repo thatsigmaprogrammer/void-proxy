@@ -1,5 +1,5 @@
-C:\Users\user\Desktop\projects\void-proxy\target\debug\deps\smol_str-2f6c20397d97c744.d: C:\Users\user\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\smol_str-0.2.2\src\lib.rs
+C:\Users\Tim\OneDrive\Рабочий стол\void-proxy\target\debug\deps\smol_str-2f6c20397d97c744.d: C:\Users\Tim\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\smol_str-0.2.2\src\lib.rs
 
-C:\Users\user\Desktop\projects\void-proxy\target\debug\deps\libsmol_str-2f6c20397d97c744.rmeta: C:\Users\user\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\smol_str-0.2.2\src\lib.rs
+C:\Users\Tim\OneDrive\Рабочий стол\void-proxy\target\debug\deps\libsmol_str-2f6c20397d97c744.rmeta: C:\Users\Tim\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\smol_str-0.2.2\src\lib.rs
 
-C:\Users\user\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\smol_str-0.2.2\src\lib.rs:
+C:\Users\Tim\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\smol_str-0.2.2\src\lib.rs:

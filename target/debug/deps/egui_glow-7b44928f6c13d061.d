@@ -1,0 +1,11 @@
+C:\Users\Tim\OneDrive\Рабочий стол\void-proxy\target\debug\deps\egui_glow-7b44928f6c13d061.d: C:\Users\Tim\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\egui_glow-0.33.3\src\lib.rs C:\Users\Tim\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\egui_glow-0.33.3\src\painter.rs C:\Users\Tim\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\egui_glow-0.33.3\src\misc_util.rs C:\Users\Tim\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\egui_glow-0.33.3\src\shader_version.rs C:\Users\Tim\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\egui_glow-0.33.3\src\vao.rs C:\Users\Tim\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\egui_glow-0.33.3\src\shader/vertex.glsl C:\Users\Tim\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\egui_glow-0.33.3\src\shader/fragment.glsl
+
+C:\Users\Tim\OneDrive\Рабочий стол\void-proxy\target\debug\deps\libegui_glow-7b44928f6c13d061.rmeta: C:\Users\Tim\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\egui_glow-0.33.3\src\lib.rs C:\Users\Tim\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\egui_glow-0.33.3\src\painter.rs C:\Users\Tim\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\egui_glow-0.33.3\src\misc_util.rs C:\Users\Tim\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\egui_glow-0.33.3\src\shader_version.rs C:\Users\Tim\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\egui_glow-0.33.3\src\vao.rs C:\Users\Tim\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\egui_glow-0.33.3\src\shader/vertex.glsl C:\Users\Tim\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\egui_glow-0.33.3\src\shader/fragment.glsl
+
+C:\Users\Tim\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\egui_glow-0.33.3\src\lib.rs:
+C:\Users\Tim\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\egui_glow-0.33.3\src\painter.rs:
+C:\Users\Tim\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\egui_glow-0.33.3\src\misc_util.rs:
+C:\Users\Tim\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\egui_glow-0.33.3\src\shader_version.rs:
+C:\Users\Tim\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\egui_glow-0.33.3\src\vao.rs:
+C:\Users\Tim\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\egui_glow-0.33.3\src\shader/vertex.glsl:
+C:\Users\Tim\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\egui_glow-0.33.3\src\shader/fragment.glsl:
